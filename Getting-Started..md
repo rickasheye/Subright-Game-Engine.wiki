@@ -70,7 +70,8 @@ Add these pieces of code to the inside of the "curly brackets", just like this.
         {
             base.Initialize(demoConfiguration);
         }
-    }```
+    }
+```
 
 I will explain each part of the code too you.
 
@@ -79,7 +80,8 @@ I will explain each part of the code too you.
         {
             RenderWindow window = new RenderWindow();
             window.Run(new AppConfiguration("Subright Demonstration"));
-        }```
+        }
+```
 
 This block of code is an entry point into your application it serves a purpose of being the event that is fired when your application is fired.
 
@@ -102,7 +104,8 @@ This part tells the application it needs to create a new Subright Window as befo
         protected override void Initialize(AppConfiguration demoConfiguration)
         {
             base.Initialize(demoConfiguration);
-        }```
+        }
+```
 
 This piece of code gets the event from the linked class for which in this case is "Canvas" and extends them out to here for your use.
 Enter your code inside the Draw Method after `base.Draw(time);` and it will repeat the code every frame per second. if you are eager to start now try entering Draw into after and it should bring up methods you can use to draw all sorts of shapes on the screen, or window.
