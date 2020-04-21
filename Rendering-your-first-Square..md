@@ -1,8 +1,8 @@
 # Rendering your first Square.
 
 This is the third wiki page in the tutorial if you are stuck please refer back to the previous two pages being in order as
-Setting up a project.
-Getting Started.
+* Setting up a project.
+* Getting Started.
 
 Now that you have all caught up lets get onto rendering our first square.
 
